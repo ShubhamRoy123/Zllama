@@ -1,0 +1,28 @@
+Ldrago Setup License Agreement
+
+Please read this agreement before installing Ldrago.
+
+1. This installer installs the Ldrago application, its local terminal agent,
+   required runtime DLL files, command shortcuts, and optional local model files.
+
+2. Ldrago is provided as-is. You are responsible for the prompts, files,
+   models, API keys, and outputs you use with it.
+
+3. Local AI models can be large and may require significant disk space,
+   memory, and CPU resources. Installation can take time when bundled models
+   are included.
+
+4. The installer adds the install folder to your user PATH so you can run:
+
+       Ldrago
+
+   from a new terminal window. The GUI can be opened with:
+
+       LdragoGUI
+
+5. This setup package contains runtime files only. It does not install or
+   expose the project source folder.
+
+6. By continuing, you agree to install Ldrago for the current Windows user.
+
+Click Yes/Agree to continue, or No/Cancel to stop installation.

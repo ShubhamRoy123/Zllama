@@ -1,0 +1,11 @@
+foreach(path_var RESOURCE_HEADER GUI_EXE AGENT_EXE GGML_DLL GGML_BASE_DLL GGML_CPU_DLL LLAMA_DLL)
+    string(REPLACE "\\" "/" ${path_var} "${${path_var}}")
+endforeach()
+
+file(WRITE "${OUT}" "#include \"${RESOURCE_HEADER}\"\n\n")
+file(APPEND "${OUT}" "IDR_SETUP_LDRAGO_GUI RCDATA \"${GUI_EXE}\"\n")
+file(APPEND "${OUT}" "IDR_SETUP_AGENT RCDATA \"${AGENT_EXE}\"\n")
+file(APPEND "${OUT}" "IDR_SETUP_GGML RCDATA \"${GGML_DLL}\"\n")
+file(APPEND "${OUT}" "IDR_SETUP_GGML_BASE RCDATA \"${GGML_BASE_DLL}\"\n")
+file(APPEND "${OUT}" "IDR_SETUP_GGML_CPU RCDATA \"${GGML_CPU_DLL}\"\n")
+file(APPEND "${OUT}" "IDR_SETUP_LLAMA RCDATA \"${LLAMA_DLL}\"\n")

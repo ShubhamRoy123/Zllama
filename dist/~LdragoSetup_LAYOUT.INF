@@ -1,0 +1,25 @@
+;*** BEGIN **********************************************************
+;**                                                                **
+;** Automatically generated on: Sat Jun 20 00:18:10 2026           **
+;**                                                                **
+;** MakeCAB Version: 5.00                                 **
+;**                                                                **
+;*** BEGIN **********************************************************
+
+
+[SourceDisksNames]
+1=Application Source Media,D:\agent-0\quantum\agentic\Ldrago\dist\~LdragoSetup.CAB,0
+
+[SourceDisksFiles]
+ggml.dll=1,,68096,0
+ggml-base.dll=1,,656384,0
+ggml-cpu.dll=1,,902656,0
+install.cmd=1,,1859,0
+LdragoGUI.exe=1,,437760,0
+llama.dll=1,,2075648,0
+my_agent.exe=1,,261120,0
+;*** END ************************************************************
+;**                                                                **
+;** Automatically generated on: Sat Jun 20 00:18:10 2026           **
+;**                                                                **
+;*** END ************************************************************
